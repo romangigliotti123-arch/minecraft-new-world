@@ -2,6 +2,14 @@
 
 A Minecraft Java Edition survival world, saved in version 26.3. No mods needed.
 
+## PLAYER DATA DOES NOT CARRY OVER TO A NEW ACCOUNT
+
+**YOUR INVENTORY, XP, ENDER CHEST AND POSITION ONLY LOAD IF YOU ALREADY PLAYED ON THIS WORLD WITH THE SAME MINECRAFT ACCOUNT. ANYONE ELSE STARTS AT SPAWN WITH NOTHING. YOU DO NOT GET THE HOST'S INVENTORY.**
+
+Player data is the part of a save that belongs to one player: what you carry, your armour, your ender chest, your XP level, your health and hunger, where you were standing and where your bed spawn is. Minecraft stores it in a separate file per account, so it follows the account and not the person holding the world files.
+
+Everything in the world itself does carry over: builds, chests and what is in them, mobs, farms, maps and the Nether and End.
+
 ## Download
 
 Get all three zips from the [latest release](../../releases/latest):
